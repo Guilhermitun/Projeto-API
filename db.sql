@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 CREATE DATABASE Chapter;
 GO
 
@@ -88,4 +88,4 @@ GO
 
 SELECT Id, Email, Tipo FROM Usuarios;
 GO
->>>>>>> bd62d182f18b884fe8a776a613f691d08f288e11
+
