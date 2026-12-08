@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 <Solution>
   <Project Path="Chapter.WebApi/Chapter.WebApi.csproj" />
 </Solution>
+=======
+<Solution>
+  <Project Path="Chapter.WebApi/Chapter.WebApi.csproj" />
+</Solution>
+>>>>>>> bd62d182f18b884fe8a776a613f691d08f288e11

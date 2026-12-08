@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## .NET
 bin/
 obj/
@@ -18,3 +19,25 @@ appsettings.*.local.json
 Thumbs.db
 Desktop.ini
 .DS_Store
+=======
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.nupkg
+project.lock.json
+artifacts/
+
+## Secrets locais
+appsettings.*.local.json
+*.pfx
+
+## Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
+>>>>>>> bd62d182f18b884fe8a776a613f691d08f288e11
