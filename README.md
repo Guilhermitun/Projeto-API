@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Chapter API
 
 API REST do aplicativo **Chapter**, para cadastro, consulta, atualização e exclusão de livros. Projeto desenvolvido para a disciplina **Desenvolvimento de APIs** (arquitetura em camadas, SQL Server, JWT e Swagger).
