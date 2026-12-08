@@ -208,4 +208,3 @@ No Swagger, clique em **Authorize**, cole o token e teste POST, PUT e DELETE.
 4. Login como comum, `DELETE /api/Livros/1` → 403.
 5. Login como admin, `DELETE /api/Livros/1` → 204.
 6. `GET /api/Livros/999` → 404.
->>>>>>> bd62d182f18b884fe8a776a613f691d08f288e11
