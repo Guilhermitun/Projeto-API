@@ -1,3 +1,7 @@
+-- AVISO: Este arquivo é uma cópia do script original localizado em Scripts/db.sql.
+-- Ele permaneceu na raiz porque enviei o projeto completo diretamente do meu computador,
+-- incluindo essa cópia. As alterações e commits foram realizados no arquivo correto,
+-- localizado na pasta Scripts.
 
 CREATE DATABASE Chapter;
 GO
